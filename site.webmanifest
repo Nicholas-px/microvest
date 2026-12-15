@@ -1,0 +1,21 @@
+{
+  "name": "Microvest Credit Limited",
+  "short_name": "Microvest",
+  "description": "Individual, business and collective loans in Tanzania.",
+  "start_url": "index.html",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#253876",
+  "icons": [
+    {
+      "src": "img/logo/microvest-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "img/logo/microvest-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Internal / non-public pages
+Disallow: /dashboard.html
+Disallow: /accounts.html
+Disallow: /transactions.html
+Disallow: /settings.html
+Disallow: /login.html
+Disallow: /register.html
+Disallow: /error.html
+Disallow: /mail.php
+
+Sitemap: https://www.microvest.co.tz/sitemap.xml
